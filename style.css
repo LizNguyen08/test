@@ -447,7 +447,7 @@ textarea {
   padding: 15px;
 }
 
-@media screen and (max-width: 480px) {
+@media screen and (max-width: 768px) {
   .header {
     background-color: #0a0941;
     display: flex;
