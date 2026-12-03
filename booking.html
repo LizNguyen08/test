@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+    <html>
+        <head>
+            <title>Bright Spark Tutoring</title>
+            <link rel="stylesheet" href = "style.css">
+            <link rel="icon" type="image/x-icon" href="favicon.png">
+        </head>
+        <body>
+            <div class="header">
+                <img src="logo.png" alt="Bright Sparks Tutoring logo">
+                <h1>BRIGHT SPARKS TUTORING</h1>
+                <a href="booking.html#bookingform"><button>Booking form</button></a>
+            </div>
+
+            <ul class="navigation">
+                <li class="bar1"><a href="index.html">Home</a></li>
+                <li class="bar1"><a href="ourtutor.html">Our tutor</a></li>
+                <li class="bar1"><a href="pricing.html">Subjects and pricing</a></li>
+                <li class="bar1"><a href="booking.html">Booking</a></li>
+                <li class="bar2"><a href="index.html#aboutus">About us</a></li>
+            </ul>
+
+            <div>
+                <h1 class="center">Available Schedule</h1>
+                <table>
+                    <tr>
+                        <th>Day of the week</th>
+                        <th>Morning</th>
+                        <th>Evening</th>
+                    </tr>
+                    <tr>
+                        <td>Monday</td>
+                        <td class="grey">No Session</td>
+                        <td>4-7pm</td>
+                    </tr>
+                    <tr>
+                        <td>Tuesday</td>
+                        <td class="grey">No Session</td>
+                        <td>4-7pm</td>
+                    </tr>
+                    <tr>
+                        <td>Wednesday</td>
+                        <td class="grey">No Session</td>
+                        <td>4-7pm</td>
+                    </tr>
+                    <tr>
+                        <td>Thursday</td>
+                        <td class="grey">No Session</td>
+                        <td>4-7pm</td>
+                    </tr>
+                    <tr>
+                        <td>Friday</td>
+                        <td class="grey">No Session</td>
+                        <td>4-7pm</td>
+                    </tr>
+                    <tr>
+                        <td>Saturday</td>
+                        <td>8-12 am</td>
+                        <td>4-7pm</td>
+                    </tr>
+                    <tr>
+                        <td>Sunday</td>
+                        <td colspan="2" class="grey">Not working on Sunday</td>
+                    </tr>
+                </table>
+            </div>
+
+            <section class="bar" id="bookingform">
+                <h2>The First Experience with Our Tutor</h2>
+            </section>
+
+            <div class="background">
+                <h1 class="center">How the First Session Works</h1>
+                <div class="sessions">
+                    <p>Your first session, like any other session, will take about one hour. During it, there will be:
+                    <ul>
+                        <li>A friendly conversation with your tutor at the beginning → Helps us understand your learning preferences</li>
+                        <li>A short assessment of your current knowledge and upcoming learning topics → Helps identify your current 
+                            strengths and areas for improvement</li>
+                    </ul>
+                    <p>This allows us to tailor future 
+                        lessons to your individual needs and create the most effective learning plan. There is no ongoing 
+                        obligation, allowing you to experience our tutoring approach before deciding whether to continue 
+                        with future sessions.</p>
+                </div>
+                
+                <p class="first">!!! Please note that the first session is charged at the standard lesson rate and is not free !!!</p>
+            </div>
+
+            <section class="bar" id="bookingform">
+                <h2>Ready to Get Started? Book Your First Session Today</h2>
+            </section>
+            
+            <div>
+                <h1 class="center">Book a session with us</h1>
+                <form onsubmit="alert('Your enquiry has been sent.')">
+                    <span class="title">Customer Details:</span>
+                    <section>
+                        <div>
+                            <label for="parent">Parent's name:</label>
+                            <input type="text" id="parent" name="parent" placeholder="e.g. Chloe Robinson">
+                        </div>
+                        <div>
+                            <label for="student">Student's name*:</label>
+                            <input type="text" id="student" name="student" placeholder="e.g. Chloe (Robinson)" required>
+                        </div>
+                        <div>
+                            <label for="contact">Email/Mobile*:</label>
+                            <input type="text" id="contact" name="contact" placeholder="e.g. chloe@gmail.com or/and 0123456789" required>
+                        </div>
+                        <div>
+                            <label for="yearlevel">Student Year Level:</label>
+                            <select id="yearlevel" name="yearlevel">
+                                <option value="7">Grade 7</option>
+                                <option value="8">Grade 8</option>
+                                <option value="9">Grade 9</option>
+                                <option value="10">Grade 10</option>
+                                <option value="11">Grade 11</option>
+                                <option value="12">Grade 12</option>
+                            </select>
+                        </div>
+                    </section>           
+
+                    <section>
+                        <span class="title">Session Details:</span>
+                        <div>
+                            <label for="type">Package Type:</label>
+                            <select id="type" name="type">
+                                <option value="single">Single session</option>
+                                <option value="10">10 sessions package</option>
+                                <option value="group">Group package</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="subject">Subject:</label>
+                            <select id="subject" name="subject">
+                                <option value="maths">Mathematics</option>
+                                <option value="science">Science</option>
+                                <option value="chemistry">Chemistry</option>
+                                <option value="physics">Physics</option>
+                                <option value="biology">Biology</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label for="time">Preferred Time:</label>
+                            <input type="time" id="time" name="time" required>
+                        </div>
+                        <div>
+                            <label for="yearlevel">Study Format*:</label>
+                            <input type="radio" id="f2f" name="format" value="f2f" required>
+                            <label for="html">Face-to-face</label>
+                            <input type="radio" id="online" name="format" value="online">
+                            <label for="html">Online</label>
+                        </div>
+                        <div>
+                            <input type="checkbox" id="ftime" name="ftime">
+                            <label for="ftime">It is my first time booking with Bright Sparks Tutoring</label>
+                        </div>
+                    </section>
+
+                    <section>
+                        <span class="title">Message:</span><br>
+                        <textarea id="message" name="message"></textarea><br>
+                    </section>
+
+                    <button type="submit">Submit Booking Form</button>
+                </form>
+            </div>
+
+            <footer>
+                <div>
+                    © 2026 Bright Sparks Tutoring. All rights reserved.
+                </div>
+                <div>
+                    Email: tutoringbrightsparks@gmail.com | Mobile: 0418 817 170
+                </div>                         
+            </footer>
+        </body>
+    </html>
